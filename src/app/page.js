@@ -59,7 +59,7 @@ export default function Landing() {
     if (currentUsers.length === 1 && currentPage > 1) {
       setCurrentPage(currentPage - 1);
     }
-    alert(`User with ID ${userId} deleted locally.`);
+    alert(`User with ID ${userId}.`);
   };
 
   if (isLoading) {
@@ -76,7 +76,7 @@ export default function Landing() {
         <h1 className="">Omni Contact Manageemment</h1>
       </div>
 
-      <div className="p-8 max-w-4xl mx-auto">
+      <div className="p-8 mx-auto">
         
         <div className="mb-6">
           <input
@@ -107,7 +107,7 @@ export default function Landing() {
                   <td className="px-6 py-4 whitespace-nowrap">
                     <button 
                       onClick={() => setSelectedUser(user)}
-                      className="text-blue-600 hover:text-blue-800 font-medium cursor-pointer underline"
+                      className="text-blue-500 font-medium cursor-pointer underline"
                     >
                       {user.name}
                     </button>
@@ -118,7 +118,7 @@ export default function Landing() {
                   <td className="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
                     <button
                       onClick={() => deleteUser(user.id)}
-                      className="text-red-600 hover:text-red-900 ml-4"
+                      className="text-red-600 ml-4"
                     >
                       Delete
                     </button>
